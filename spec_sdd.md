@@ -1,6 +1,6 @@
-## 17. Integração com ferramentas SDD
+## Integração com ferramentas SDD
 
-### 17.1 Ferramentas disponíveis
+### 1. Ferramentas disponíveis
 
 O processo SDD pode utilizar duas ferramentas externas:
 
@@ -32,7 +32,7 @@ Artefatos e comandos:
 - Archive
 - Verify, quando habilitado
 
-### 17.2 Seleção da metodologia
+### 2. Seleção da metodologia
 
 O Orchestrator deve identificar qual ferramenta utilizar antes de iniciar o trabalho.
 
@@ -46,7 +46,7 @@ Adotar as seguintes regras:
 
 Não utilizar as duas ferramentas para produzir especificações concorrentes da mesma mudança.
 
-### 17.3 Mapeamento dos agentes
+### 3. Mapeamento dos agentes
 
 | Agente OpenCode | GitHub Spec Kit | OpenSpec |
 |---|---|---|
@@ -60,7 +60,7 @@ Não utilizar as duas ferramentas para produzir especificações concorrentes da
 
 Os comandos das ferramentas são executados pelos agentes apropriados, enquanto o Orchestrator controla as dependências, as aprovações e a qualidade dos resultados.
 
-### 17.4 Regras de execução
+### 4. Regras de execução
 
 Antes de executar qualquer workflow:
 
@@ -73,7 +73,7 @@ Antes de executar qualquer workflow:
 
 O Orchestrator deve utilizar os comandos e skills efetivamente instalados. Não deve presumir que um comando existe apenas porque aparece nesta documentação.
 
-### 17.5 GitHub Spec Kit — Workflow
+### 5. GitHub Spec Kit — Workflow
 
 Para uma nova funcionalidade:
 
@@ -90,7 +90,7 @@ Para uma nova funcionalidade:
 11. Reviewer Agent revisa a conformidade.
 12. Orchestrator coordena Converge e a entrega.
 
-### 17.6 OpenSpec — Workflow
+### 6. OpenSpec — Workflow
 
 Para uma mudança em sistema existente:
 
@@ -106,7 +106,7 @@ Para uma mudança em sistema existente:
 10. Orchestrator valida a atualização das especificações.
 11. Archive é executado após a aprovação final.
 
-### 17.7 Fonte oficial das especificações
+### 7. Fonte oficial das especificações
 
 Manter os artefatos de cada ferramenta em seus respectivos diretórios.
 
@@ -125,7 +125,7 @@ Não copiar automaticamente documentos de uma ferramenta para a outra.
 
 Caso seja necessário migrar especificações, o Orchestrator deve realizar uma análise de equivalência, preservar identificadores e rastreabilidade e solicitar validação antes de considerar a migração concluída.
 
-### 17.8 Critérios de conclusão
+### 8. Critérios de conclusão
 
 Uma operação SDD somente pode ser concluída quando:
 
